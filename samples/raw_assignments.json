@@ -1,0 +1,6 @@
+[
+  {"id": 102, "title": "Lab   report 2", "course": "Systems Engineering", "due": 4070995200, "url": "https://moodle.example.com/mod/assign/view.php?id=102"},
+  {"id": 101, "title": "Project proposal", "course": "Systems Engineering", "due": 4070908800, "url": "https://moodle.example.com/mod/assign/view.php?id=101"},
+  {"id": 101, "title": "Project proposal", "course": "Systems Engineering", "due": 4070908800, "url": "https://moodle.example.com/mod/assign/view.php?id=101"},
+  {"id": 103, "title": "Presentation", "course": "Systems Engineering", "due": null, "url": "https://moodle.example.com/mod/assign/view.php?id=103"}
+]
